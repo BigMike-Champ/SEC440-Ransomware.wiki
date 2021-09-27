@@ -5,6 +5,6 @@
 
 
 # Journals
-* [Michael Verdi]
-* [Aaron Leach]
-* [Group]
+* [Michael Verdi]()
+* [Aaron Leach]()
+* [Group]()
