@@ -2,3 +2,9 @@
 
 
 # Mitigation
+
+
+# Journals
+* [Michael Verdi]
+* [Aaron Leach]
+* [Group]
