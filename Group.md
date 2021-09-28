@@ -18,12 +18,11 @@
 ### 9/27
 * Setup Github
 * Worked on Python Program automation
-*
 
 ### 9/28
-*
-*
-*
+* finished Ransomware Plan
+* Automation
+* Blue team research
 
 
 ### 10/2
