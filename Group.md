@@ -26,9 +26,10 @@
 
 
 ### 10/2
-*
+* Blue team Research
 *
 *
 
 
 # Reflection
+Through this project the group found it most interesting the way in which something designed to protect data was used to steal and ransom people's data. The idea of generating the keys and then implementing it so that the keys were easily removed to prevent use by a victim was a significant challenge for us. Overall 
