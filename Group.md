@@ -27,8 +27,13 @@
 
 ### 10/2
 * Blue team Research
-*
-*
+* Backup Installation
+* Mitigation Deployment
+
+### 10/3
+* Mitigation was finished
+* Github
+* Video
 
 
 # Reflection
